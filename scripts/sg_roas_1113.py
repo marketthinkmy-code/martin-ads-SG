@@ -4,8 +4,10 @@ Operator 13 Nov: 「我希望你的分析建议基准也有 CPA，不要只是�
 Spend = SG老户 + HK, all ads. Sales = Paid Student List rows whose UTM campaign is a campaign on SG老户 / HK
 (CLAUDE.md Lead Quality rule 8); revenue = the row's amount (price fallback from config). Rows with no UTM are
 counted apart (could be organic or untracked; never added to SG). Week = Thursday → Wednesday (the webinar day),
-a sale dated on or before that Wednesday belongs to that week. Sheet rows 1331–1335 ignored (operator 12 Nov).
-No names / emails / phones. No writes.
+a sale dated on or before that Wednesday belongs to that week.
+Placeholder rows (no name, no email, no phone — the CS team pre-fills date + amount before a webinar) are not
+sales and are skipped (operator 23 Nov 选 A; replaces the fixed "rows 1331–1335" skip of 12 Nov, which drifted
+onto two real sales once rows shifted). No names / emails / phones are printed. No writes.
 """
 from __future__ import annotations
 
@@ -20,7 +22,19 @@ from adbot.logging import final_summary, get_logger
 from adbot.settings import load_settings
 
 ACCTS = ["act_1024930575770087", "act_1179668409969241"]
-IGNORE = set(range(1331, 1336))
+
+
+def name_columns(header):
+    """Indexes of person-name columns ("Name" / "姓名"), not "Campaign Name" etc."""
+    return [i for i, h in enumerate(header) if (h or "").strip().lower() in ("name", "姓名", "名字")]
+
+
+def is_placeholder(row, name_cols, email_cols, phone_cols):
+    """True when the row has no name, no email and no phone — a pre-filled empty slot, not a sale."""
+    for i in name_cols + email_cols + phone_cols:
+        if i < len(row) and (row[i] or "").strip():
+            return False
+    return True
 
 
 def main():
@@ -47,9 +61,14 @@ def main():
     def cell(r, k):
         j = cols.get(k, -1)
         return (r[j] if 0 <= j < len(r) else "").strip()
-    sg, nout = [], []
+    name_cols = name_columns(vals[hi])
+    em_cols, ph_cols = cpa.person_columns(vals[hi])
+    sg, nout, skipped = [], [], []
     for n, r in enumerate(vals[hi + 1:], start=hi + 2):
-        if n in IGNORE or not any((x or "").strip() for x in r):
+        if not any((x or "").strip() for x in r):
+            continue
+        if is_placeholder(r, name_cols, em_cols, ph_cols):
+            skipped.append(n)
             continue
         d = cpa.parse_date(cell(r, "date"))
         if not d or d < today - dt.timedelta(days=120):
@@ -73,6 +92,10 @@ def main():
                  lbl, sp, len(xs), rev, f"RM{sp / len(xs):.2f}" if xs else "—（0 单）", f"{rev / sp:.2f}" if sp else "—",
                  rev - sp, no)
     log.info("SG 整体（SG老户 + HK 全部花费 · 成交表 UTM 对上 SG 的单）· 读数 %s", today)
+    log.info("  跳过的空行（没有名字、电邮、电话，不算成交）%d 行：第 %s 行", len(skipped),
+             ", ".join(str(n) for n in skipped[-30:]) or "—")
+    for x in sorted(sg, key=lambda t: t[0])[-8:]:
+        log.info("  最近的 SG 成交：%s · RM%.2f", x[0], x[1])
     for days in (30, 60, 90):
         line(f"最近 {days} 天", today - dt.timedelta(days=days - 1), today)
     log.info("按直播周（星期四 → 星期三直播）：")
