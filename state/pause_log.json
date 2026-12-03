@@ -596,5 +596,22 @@
     "cpl": null,
     "cpa": null,
     "cpa_sales": 0
+  },
+  {
+    "ts": "2026-12-03T05:38:57+00:00",
+    "entity_id": "120259459021510093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 51.69,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": 1301.89,
+    "cpa_sales": 1
+  },
+  {
+    "ts": "2026-12-03T05:38:59+00:00",
+    "entity_id": "120259458979710093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
   }
 ]
