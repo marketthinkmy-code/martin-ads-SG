@@ -630,5 +630,16 @@
     "entity_id": "120236610149250093",
     "entity_type": "campaign",
     "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-12-09T16:06:24+00:00",
+    "entity_id": "120259459021510093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 0.0,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": 1303.26,
+    "cpa_sales": 1
   }
 ]
