@@ -641,5 +641,14 @@
     "cpl": null,
     "cpa": 1303.26,
     "cpa_sales": 1
+  },
+  {
+    "ts": "2026-12-10T13:37:42+00:00",
+    "entity_id": "120259645490150093",
+    "entity_type": "campaign",
+    "reason": "campaign_zero_results_over_line",
+    "spend": 151.31,
+    "results": 0.0,
+    "line_myr": 150.0
   }
 ]
