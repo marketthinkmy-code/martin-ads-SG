@@ -650,5 +650,22 @@
     "spend": 151.31,
     "results": 0.0,
     "line_myr": 150.0
+  },
+  {
+    "ts": "2026-12-12T15:37:10+00:00",
+    "entity_id": "120259499603470093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 148.1,
+    "results": 1.0,
+    "cpl": 148.1,
+    "cpa": 1301.26,
+    "cpa_sales": 2
+  },
+  {
+    "ts": "2026-12-12T15:37:11+00:00",
+    "entity_id": "120259499592070093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
   }
 ]
