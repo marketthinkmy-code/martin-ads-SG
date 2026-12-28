@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import re
 from collections import defaultdict
 from typing import Any, Dict, List
@@ -63,6 +64,8 @@ def main() -> None:
     n_sales: Dict[int, Dict[str, int]] = {w: defaultdict(int) for w in WINDOWS}
     n_all: Dict[str, int] = defaultdict(int)
     creatives: Dict[str, Dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    creatives_all: Dict[str, Dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    last_sale: Dict[str, dt.date] = {}
     raw_names: Dict[str, set] = defaultdict(set)
     no_adset = 0
     for x in sales:
@@ -81,6 +84,9 @@ def main() -> None:
             done.add(k)
             raw_names[k].add(aname[:40])
             n_all[k] += 1
+            creatives_all[k][(ad or "")[:30]] += 1
+            if x.date > last_sale.get(k, dt.date.min):
+                last_sale[k] = x.date
             if x.date >= today - dt.timedelta(days=90):
                 creatives[k][(ad or "")[:30]] += 1
             for w in WINDOWS:
@@ -145,7 +151,34 @@ def main() -> None:
         log.info("    名字：%s", " / ".join(sorted(raw_names[k]))[:150])
         if sig.get(k):
             log.info("    定向：%s", sig[k])
+    if os.environ.get("ADBOT_LIFETIME") == "1":
+        _lifetime(log, g, token, n_all, creatives_all, last_sale, raw_names, sig)
     final_summary(log, "audience rank done · read-only")
+
+
+def _lifetime(log, g, token, n_all, creatives_all, last_sale, raw_names, sig) -> None:
+    """Operator 28 Dec: 过往新加坡成交的家长里面，最多被成交的受众 — every audience that ever sold in SG,
+    ranked by lifetime SG sales, with lifetime spend / leads (Meta date_preset maximum, SG old + HK)."""
+    spl: Dict[str, float] = defaultdict(float)
+    ldl: Dict[str, float] = defaultdict(float)
+    for _, acct in ACCOUNTS:
+        for r in g._get_all(f"{acct}/insights", {"level": "adset", "limit": 500, "date_preset": "maximum",
+                                                 "fields": "adset_name,spend,actions"}):
+            k = aud_key(r.get("adset_name") or "")
+            spl[k] += _f(r.get("spend"))
+            ldl[k] += extract_results(r.get("actions"), token)
+    log.info("═" * 120)
+    log.info("全史受众排名（按全史 SG 单数）· 全史花费 / lead 来自 Meta maximum（SG老 + HK，按 ad set 名字合并）")
+    for k in sorted(n_all, key=lambda k: (-n_all[k], k)):
+        n, spend, leads = n_all[k], spl[k], ldl[k]
+        cpa_s = f"CPA {spend / n:,.0f}" if spend else "CPA —（Meta 找不到同名 ad set 花费）"
+        log.info("▌%s · 全史 %d单 · 花 RM%s · %s · %dL%s · 最后一单 %s", k[:40], n, f"{spend:,.0f}", cpa_s,
+                 int(leads), f" · 买家转化 {n / leads * 100:.1f}%" if leads else "", last_sale.get(k))
+        top = sorted(creatives_all[k].items(), key=lambda kv: -kv[1])[:5]
+        log.info("    成交的片：%s", " · ".join(f"{nm} ×{c}" for nm, c in top))
+        log.info("    名字：%s", " / ".join(sorted(raw_names[k]))[:150])
+        if sig.get(k):
+            log.info("    定向：%s", sig[k])
 
 
 if __name__ == "__main__":
