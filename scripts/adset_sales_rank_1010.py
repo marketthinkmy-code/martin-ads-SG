@@ -169,7 +169,7 @@ def _lifetime(log, g, token, n_all, creatives_all, last_sale, raw_names, sig) ->
             ldl[k] += extract_results(r.get("actions"), token)
     log.info("═" * 120)
     log.info("全史受众排名（按全史 SG 单数）· 全史花费 / lead 来自 Meta maximum（SG老 + HK，按 ad set 名字合并）")
-    for k in sorted(n_all, key=lambda k: (-n_all[k], k)):
+    for k in sorted((k for k in n_all if n_all[k]), key=lambda k: (-n_all[k], k)):
         n, spend, leads = n_all[k], spl[k], ldl[k]
         cpa_s = f"CPA {spend / n:,.0f}" if spend else "CPA —（Meta 找不到同名 ad set 花费）"
         log.info("▌%s · 全史 %d单 · 花 RM%s · %s · %dL%s · 最后一单 %s", k[:40], n, f"{spend:,.0f}", cpa_s,
