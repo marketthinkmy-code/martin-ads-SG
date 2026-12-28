@@ -143,6 +143,9 @@ kpi:
     - campaign_contains: "赢家"           # 20 Nov: 赢家 1-1-3 A / B, two CBO RM75 campaigns, 3 picked posts each, SG old
       min_spend_myr: 90.00
       campaign_zero_lead_spend_myr: 150.00
+    - campaign_contains: "12月新片"       # 28 Dec: 12 MY posts on SG old, 3 ABO 1-4-4 (F&D + Milk / F&R / H&W), RM80 per ad set, start 12/31 00:00
+      min_spend_myr: 90.00
+      campaign_zero_lead_spend_myr: 150.00
   cpl_hold: []                           # 17 Oct operator 「监控完全部 SG 广告」: the 12 Sep hold list is cleared.
                                          # NOTE: a held ad is exempt from the zero-registration kill AND the
                                          # budget cut (code: monitor_cpl.evaluate_account), not only from CPL.
