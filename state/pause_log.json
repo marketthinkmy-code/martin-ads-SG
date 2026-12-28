@@ -1,1 +1,671 @@
-[]
+[
+  {
+    "ts": "2026-09-12T01:20:18+00:00",
+    "entity_id": "120258189810580093",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 100.0,
+    "new_daily_myr": 70.0,
+    "cpl": 158.75,
+    "spend": 158.75,
+    "results": 1.0
+  },
+  {
+    "ts": "2026-09-12T10:38:39+00:00",
+    "entity_id": "120256985982080093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 6.52,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": 1210.38,
+    "cpa_sales": 1
+  },
+  {
+    "ts": "2026-09-14T13:06:57+00:00",
+    "entity_id": "120256985982080093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 23.55,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": 1227.41,
+    "cpa_sales": 1
+  },
+  {
+    "ts": "2026-09-18T17:38:50+00:00",
+    "entity_id": "120258340092920093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 149.52,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-09-20T01:42:12+00:00",
+    "entity_id": "120258340098350093",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 80.0,
+    "new_daily_myr": 56.0,
+    "cpl": 95.88,
+    "spend": 287.65,
+    "results": 3.0
+  },
+  {
+    "ts": "2026-09-27T18:17:53+00:00",
+    "entity_id": "120250015467160335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 80.0,
+    "new_daily_myr": 56.0,
+    "cpl": 152.98,
+    "spend": 152.98,
+    "results": 1.0
+  },
+  {
+    "ts": "2026-09-28T23:57:52+00:00",
+    "entity_id": "120247184595590093",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 200.0,
+    "new_daily_myr": 140.0,
+    "cpl": 155.16,
+    "spend": 155.16,
+    "results": 1.0
+  },
+  {
+    "ts": "2026-10-09T02:31:59+00:00",
+    "entity_id": "120258845186730093",
+    "entity_type": "campaign",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 100.0,
+    "new_daily_myr": 70.0,
+    "cpl": 114.36,
+    "spend": 114.36,
+    "results": 1.0
+  },
+  {
+    "ts": "2026-10-09T16:36:54+00:00",
+    "entity_id": "120258845186730093",
+    "entity_type": "campaign",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 70.0,
+    "new_daily_myr": 50.0,
+    "cpl": 80.56,
+    "spend": 161.12,
+    "results": 2.0
+  },
+  {
+    "ts": "2026-10-11T18:11:41+00:00",
+    "entity_id": "120250236477820335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 80.54,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-12T16:58:31+00:00",
+    "entity_id": "120250236480290335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 70.0,
+    "new_daily_myr": 50.0,
+    "cpl": 79.32,
+    "spend": 158.64,
+    "results": 2.0
+  },
+  {
+    "ts": "2026-10-13T11:40:43+00:00",
+    "entity_id": "120250236476500335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 80.0,
+    "new_daily_myr": 56.0,
+    "cpl": 74.62,
+    "spend": 223.86,
+    "results": 3.0
+  },
+  {
+    "ts": "2026-10-16T13:59:13+00:00",
+    "entity_id": "120250067332510335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 70.0,
+    "new_daily_myr": 50.0,
+    "cpl": 73.29,
+    "spend": 146.58,
+    "results": 2.0
+  },
+  {
+    "ts": "2026-10-17T01:29:44+00:00",
+    "entity_id": "120250236476500335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 56.0,
+    "new_daily_myr": 50.0,
+    "cpl": 75.74,
+    "spend": 151.48,
+    "results": 2.0
+  },
+  {
+    "ts": "2026-10-23T17:28:38+00:00",
+    "entity_id": "120250374484120335",
+    "entity_type": "ad",
+    "reason": "cpl_over_kill_multiple_no_sales",
+    "spend": 105.71,
+    "results": 1.0,
+    "cpl": 105.71,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-23T17:28:40+00:00",
+    "entity_id": "120250236479810335",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 422.78,
+    "results": 8.0,
+    "cpl": 52.85,
+    "cpa": 2111.95,
+    "cpa_sales": 1
+  },
+  {
+    "ts": "2026-10-23T23:32:14+00:00",
+    "entity_id": "120250334622660335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 90.0,
+    "new_daily_myr": 63.0,
+    "cpl": 72.55,
+    "spend": 217.65,
+    "results": 3.0
+  },
+  {
+    "ts": "2026-10-24T06:19:53+00:00",
+    "entity_id": "120250374495520335",
+    "entity_type": "ad",
+    "reason": "cpl_over_kill_multiple_no_sales",
+    "spend": 138.58,
+    "results": 1.0,
+    "cpl": 138.58,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-25T23:35:23+00:00",
+    "entity_id": "120250236478750335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 195.0,
+    "new_daily_myr": 136.5,
+    "cpl": 72.78,
+    "spend": 946.11,
+    "results": 13.0
+  },
+  {
+    "ts": "2026-10-26T20:01:48+00:00",
+    "entity_id": "120250236478750335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 100.0,
+    "new_daily_myr": 70.0,
+    "cpl": 76.74,
+    "spend": 1074.35,
+    "results": 14.0
+  },
+  {
+    "ts": "2026-10-27T19:48:36+00:00",
+    "entity_id": "120250464911280335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 93.15,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-27T19:48:41+00:00",
+    "entity_id": "120250236478750335",
+    "entity_type": "adset",
+    "reason": "cpl_over_target_budget_cut",
+    "old_daily_myr": 70.0,
+    "new_daily_myr": 50.0,
+    "cpl": 81.88,
+    "spend": 1146.3,
+    "results": 14.0
+  },
+  {
+    "ts": "2026-10-27T23:16:35+00:00",
+    "entity_id": "120250464913810335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 95.43,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-28T02:26:37+00:00",
+    "entity_id": "120250464916170335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 93.77,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-28T02:26:40+00:00",
+    "entity_id": "120250464915130335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 103.15,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-28T02:26:42+00:00",
+    "entity_id": "120250464910570335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 110.6,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-28T02:26:43+00:00",
+    "entity_id": "120250464912070335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 100.12,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-29T13:45:39+00:00",
+    "entity_id": "120258728158280093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 224.12,
+    "sales": 1,
+    "ads": [
+      "Hook 3：倒掉牛奶"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:45:44+00:00",
+    "entity_id": "120258493502800093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 100.0,
+    "new_daily_myr": 120.0,
+    "cpa": 124.59,
+    "sales": 1,
+    "ads": [
+      "Hook 3：倒掉牛奶"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:45:49+00:00",
+    "entity_id": "120257884626570093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 65.0,
+    "new_daily_myr": 78.0,
+    "cpa": 432.6,
+    "sales": 1,
+    "ads": [
+      "🌟 Hook 2：你還在把麵包當早餐？"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:45:54+00:00",
+    "entity_id": "120257269400010093",
+    "entity_type": "campaign",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 119.96,
+    "sales": 1,
+    "ads": [
+      "Video 12：15歲以上試了五六種方法沒長高"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:45:59+00:00",
+    "entity_id": "120256599020440093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 34.58,
+    "sales": 1,
+    "ads": [
+      "MAR Video Hook 3: 准备早餐面包"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:04+00:00",
+    "entity_id": "120257934304620093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 225.35,
+    "sales": 1,
+    "ads": [
+      "MAR Video Hook 3: 准备早餐面包"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:06+00:00",
+    "entity_id": "120241408854930093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 25.29,
+    "sales": 1,
+    "ads": [
+      "Video 1: 流鼻涕 咳嗽 allergy 每晚睡不好"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:10+00:00",
+    "entity_id": "120242606093210093",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 27.2,
+    "sales": 1,
+    "ads": [
+      "Hook 7: 担心孩子的高度没跟得上年龄该有的高度"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:26+00:00",
+    "entity_id": "120250067332510335",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 646.97,
+    "sales": 2,
+    "ads": [
+      "MAR Video 5：林書豪story"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:32+00:00",
+    "entity_id": "120250066977460335",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 165.55,
+    "sales": 1,
+    "ads": [
+      "Hook 3：倒掉牛奶"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:36+00:00",
+    "entity_id": "120250013469590335",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 563.69,
+    "sales": 1,
+    "ads": [
+      "Hook 3：倒掉牛奶"
+    ]
+  },
+  {
+    "ts": "2026-10-29T13:46:40+00:00",
+    "entity_id": "120250013348250335",
+    "entity_type": "adset",
+    "reason": "cpa_within_target_budget_raise",
+    "old_daily_myr": 50.0,
+    "new_daily_myr": 60.0,
+    "cpa": 239.06,
+    "sales": 1,
+    "ads": [
+      "Video 12：15歲以上試了五六種方法沒長高"
+    ]
+  },
+  {
+    "ts": "2026-10-29T23:25:33+00:00",
+    "entity_id": "120258189819400093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 93.01,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-29T23:25:35+00:00",
+    "entity_id": "120257496415810093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 102.06,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-29T23:25:36+00:00",
+    "entity_id": "120257496414280093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-10-29T23:25:48+00:00",
+    "entity_id": "120250067491600335",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 102.55,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-10-29T23:25:49+00:00",
+    "entity_id": "120250067471130335",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-11-06T16:18:47+00:00",
+    "entity_id": "120244879844730093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 96.64,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-06T21:39:48+00:00",
+    "entity_id": "120250914933320093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 96.89,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-07T01:15:37+00:00",
+    "entity_id": "120254100564700093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 100.96,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-07T01:15:39+00:00",
+    "entity_id": "120248271485670093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 108.5,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-07T01:15:40+00:00",
+    "entity_id": "120243308701380093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 101.04,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-07T01:15:41+00:00",
+    "entity_id": "120239099098710093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-11-07T01:15:42+00:00",
+    "entity_id": "120248271485680093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-11-11T01:40:02+00:00",
+    "entity_id": "120259458984840093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 94.08,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-11T01:40:04+00:00",
+    "entity_id": "120259458998430093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 90.5,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-11-11T01:40:05+00:00",
+    "entity_id": "120259459008630093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 95.85,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-12-03T05:38:57+00:00",
+    "entity_id": "120259459021510093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 51.69,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": 1301.89,
+    "cpa_sales": 1
+  },
+  {
+    "ts": "2026-12-03T05:38:59+00:00",
+    "entity_id": "120259458979710093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-12-05T01:17:32+00:00",
+    "entity_id": "120241408854940093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 108.68,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2026-12-05T01:17:33+00:00",
+    "entity_id": "120236610149250093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2026-12-09T16:06:24+00:00",
+    "entity_id": "120259459021510093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 0.0,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": 1303.26,
+    "cpa_sales": 1
+  },
+  {
+    "ts": "2026-12-10T13:37:42+00:00",
+    "entity_id": "120259645490150093",
+    "entity_type": "campaign",
+    "reason": "campaign_zero_results_over_line",
+    "spend": 151.31,
+    "results": 0.0,
+    "line_myr": 150.0
+  },
+  {
+    "ts": "2026-12-12T15:37:10+00:00",
+    "entity_id": "120259499603470093",
+    "entity_type": "ad",
+    "reason": "cpa_hard_stop",
+    "spend": 148.1,
+    "results": 1.0,
+    "cpl": 148.1,
+    "cpa": 1301.26,
+    "cpa_sales": 2
+  },
+  {
+    "ts": "2026-12-12T15:37:11+00:00",
+    "entity_id": "120259499592070093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  }
+]
