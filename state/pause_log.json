@@ -700,5 +700,72 @@
     "cpl": null,
     "cpa": null,
     "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-01T01:37:16+00:00",
+    "entity_id": "120260193748370093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 101.66,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-01T01:37:18+00:00",
+    "entity_id": "120260193747490093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 99.0,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-01T01:37:21+00:00",
+    "entity_id": "120260193744310093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 95.99,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-01T01:37:22+00:00",
+    "entity_id": "120260193743110093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 101.23,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-01T01:37:24+00:00",
+    "entity_id": "120260193739640093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 102.94,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-01T01:37:24+00:00",
+    "entity_id": "120260193738870093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2027-01-01T01:37:25+00:00",
+    "entity_id": "120260193741720093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
   }
 ]
