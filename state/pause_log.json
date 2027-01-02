@@ -767,5 +767,27 @@
     "entity_id": "120260193741720093",
     "entity_type": "campaign",
     "reason": "campaign_without_live_ads"
+  },
+  {
+    "ts": "2027-01-02T03:37:12+00:00",
+    "entity_id": "120260245837970093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 95.53,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-02T03:37:13+00:00",
+    "entity_id": "120260245838280093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 90.35,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
   }
 ]
