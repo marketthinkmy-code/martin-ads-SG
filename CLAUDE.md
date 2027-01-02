@@ -10,7 +10,7 @@
 
 ## 9 条规矩
 
-1. 测新片用 ABO，一个 ad set 只放一支片，放在 SG 老户（operator 2026-11-09 改，原来放 HK：11/5–11/9 SG老户 CPL RM141.69、HK RM205.89），单支花到 RM90 还零 lead 就关（2026-10-17 起全部 SG 广告统一 RM90）。
+1. 测新片用 ABO，一个 ad set 只放一支片，放在 SG 老户（operator 2026-11-09 改，原来放 HK：11/5–11/9 SG老户 CPL RM141.69、HK RM205.89），单支花到 RM80 还零 lead 就关（2026-10-17 起全部 SG 广告统一 RM90；operator 2027-01-02「要改哦 80」改成 RM80，monitor 的 config cpl_min_spend_myr 和所有 overrides 都是 80）。
 2. 建议加预算时，每次加 20%，加完看满 2 天再动（operator 2026-10-29 定，原来是最多 30%）。
 3. 复活旧片前，先看它停之前最后 7 天有没有 lead，没有就不复活。
 4. 判一支片不行之前，先看它在 MY、HK、SG 老户三个账户的数据。
@@ -29,7 +29,7 @@
 - 建议不能只看 CPL（operator 2026-11-13「我希望你的分析建议基准也有 CPA，不要只是看 CPL，我的结果还是整体项目的 ROAS，赚不赚钱」）：每个建议都要同时写单支广告的 CPA / ROAS（60 天自己成交）和 SG 整体项目的 ROAS、赚 / 亏（SG老户 + HK 全部花费 vs 成交表 UTM 对上 SG 的营收，无 UTM 成交另列不算进 SG）。整体数字用 scripts/sg_roas_1113.py（workflow adbot-sg-roas.yml，只读，按直播周和 30 / 60 / 90 天）。例外（operator 2026-11-16「以后汇报不要给我 SG 整体项目…我只要广告方面的汇报」）：每日广告汇报不再列 SG 整体项目那一节（30 / 60 / 90 天、直播周、本期 0 / 1 / 2 单赚亏），只报广告：花费、报名、CPL、单支广告 60 天 CPA / ROAS、关停。adbot-sg-roas 只在 11/19 起止损线检查时跑，结果一行带过。
 - 止损线（operator 2026-11-13 选 A）：如果 2026-11-18 直播 SG 0 成交（成交表 UTM 对上 SG老户 / HK、日期 11/12–11/18，用 adbot-sg-roas.yml 读），11/19 起的新一期只开 60 天内有自己成交（UTM campaign + ad set + ad 都对上）的广告，其他没有成交记录的广告先不开、已开的关掉；先找直播 / 跟进成交的问题，operator 说可以再放钱才开别的。成交表还没更新 11/18 的成交时先问 operator，不能当 0 单处理。
 - 不要动 MY 账户，除非 operator 明确要求。
-- 监控的 RM90 零报名线只放过最近 60 天内有自己成交（UTM campaign + ad set + ad 都对上）的广告；成交在 60 天前的旧卖家照样会被关。重开旧片前要先讲清楚这一点（operator 2026-11-07 选 A，维持不改）。
+- 监控的 RM80 零报名线（2027-01-02 起，原 RM90）只放过最近 60 天内有自己成交（UTM campaign + ad set + ad 都对上）的广告；成交在 60 天前的旧卖家照样会被关。重开旧片前要先讲清楚这一点（operator 2026-11-07 选 A，维持不改）。
 - 认「自己成交」时，Paid 表那一行的 UTM 和报名表上这个人（同电邮或同电话）的报名 UTM 都看，campaign + ad set + ad 三层都要对上（operator 2026-11-19「让 monitor 认成交时，也看报名表上这个人是从哪支 ad 报名的…一定要看完 campaign、ad set、ad」，起因：11/18 两单 Paid 表 UTM 错位，monitor 认不到）。报名表取这个人在成交日或之前最近一次三层齐全的报名；两边指向不同广告就两支都算，同一支只算一次。监控（src/adbot/monitor_cpl.py）、cycle-check、scripts/reopen_sellers_1118.py check 都用 src/adbot/cpa.py 的 sale_utms()。
 - 关广告时，campaign 里没有在跑的广告了，就连 campaign 一起关；不要留 ad / ad set 关了但 campaign 还开着（operator 2026-10-29 定；监控和 scripts/pause_ads_1029.py 都会这样做）。
 - 回复用中文，先给结论，数字放进表格。
