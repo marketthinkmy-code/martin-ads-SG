@@ -789,5 +789,33 @@
     "cpl": null,
     "cpa": null,
     "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-02T05:37:23+00:00",
+    "entity_id": "120260245840960093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 87.42,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-02T05:37:25+00:00",
+    "entity_id": "120260245840100093",
+    "entity_type": "ad",
+    "reason": "zero_results_over_min_spend",
+    "spend": 89.64,
+    "results": 0.0,
+    "cpl": null,
+    "cpa": null,
+    "cpa_sales": 0
+  },
+  {
+    "ts": "2027-01-02T05:37:26+00:00",
+    "entity_id": "120260245837670093",
+    "entity_type": "campaign",
+    "reason": "campaign_without_live_ads"
   }
 ]
